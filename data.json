@@ -26,9 +26,13 @@
         "Customer Service Management (CSM)",
         "Service Portal",
         "HRSD",
-        "CMDB"
+        "CMDB",
+        "Flow Designer",
+        "Scoped Applications and ServiceNow SDK (Fluent)",
+        "UI Builder and HRSD (Lifecycle Events",
+        "Employee Center)"
       ],
-      "category": "Core Modules"
+      "category": "ServiceNow"
     },
     {
       "items": [
@@ -39,9 +43,36 @@
         "REST/SOAP APIs",
         "HTML",
         "CSS",
-        "SQL"
+        "SQL",
+        "Database Views",
+        "Reporting",
+        "and Slack Spoke"
       ],
-      "category": "Development & APIs"
+      "category": "ServiceNow Development"
+    },
+    {
+      "category": "Freshservice",
+      "items": [
+        "Service Catalog / Workflow Automator",
+        "Custom Objects / Approvals",
+        "REST API / Webhooks / Orchestration"
+      ]
+    },
+    {
+      "category": "Identity & Integrations",
+      "items": [
+        "Okta API / Active Directory / Oracle HCM",
+        "REST and SOAP APIs / eBonding",
+        "SSH / JDBC"
+      ]
+    },
+    {
+      "category": "Languages & Data",
+      "items": [
+        "JavaScript / Python / Java (Spring Boot) / PowerShell",
+        "SQL / PostgreSQL / Informix",
+        "HTML / CSS"
+      ]
     },
     {
       "items": [
@@ -52,15 +83,22 @@
         "GitHub",
         "Claude",
         "ChatGPT",
-        "Slack"
+        "Slack",
+        "AWS (S3",
+        "SQS)",
+        "Docker",
+        "Kubernetes (EKS)",
+        "and Helm",
+        "GitHub Actions and Argo CD"
       ],
-      "category": "Platform Tools"
+      "category": "Cloud & Delivery"
     }
   ],
   "profile": {
     "name": "Lakshmi Chaitanya Reddy Idamakanti",
     "about": [
-      "ServiceNow Developer with 4.5+ years of experience specializing in Customer Service Management (CSM), HRSD, ITSM custom application development, and platform integrations. CSA and CAD certified with expertise in automated workflows using Flow Designer, Glide APIs, Script Includes, and Business Rules. Skilled in Service Portal, UI Builder, and REST/SOAP eBonding integrations with CMDB alignment. Leverages enterprise-approved AI tools to streamline technical development and drive solution delivery across Agile teams."
+      "I design, build, and support enterprise ServiceNow solutions across ITSM, CSM, HR Service Delivery (HRSD), and custom scoped applications. I hold ServiceNow CIS-HRSD, CAD, and CSA certifications.",
+      "I help lead a ServiceNow-to-Freshservice migration, documenting legacy applications, automating catalog migration, and delivering replacement identity and access services using Python, Java, PostgreSQL, AWS, and Kubernetes. My work includes workflow automation, REST/SOAP integrations, secure platform design, and production support across global teams."
     ],
     "email": "lakshmichaitanyareddyi@gmail.com",
     "links": [
@@ -84,79 +122,99 @@
       "alt": "",
       "src": ""
     },
-    "title": "lakshmichaitanyareddyi@gmail.com",
-    "status": "Available for projects",
+    "title": "Senior ServiceNow Developer",
+    "status": "Open to new roles",
     "ogImage": {
       "alt": "",
       "src": ""
     },
     "siteUrl": "",
-    "tagline": "ServiceNow Developer with 4.5+ years of experience specializing in Customer Service Management (CSM), HRSD, ITSM custom application development, and platform integrations.",
-    "location": "Hyderabad",
-    "resumeUrl": "assets/lakshmi-chaitanya-reddy-idamakanti-20de72be.pdf",
-    "shortName": "Lakshmi",
+    "tagline": "Senior ServiceNow Developer with 4.5+ years of experience across ITSM, CSM, HR Service Delivery (HRSD), and custom scoped applications. CIS-HRSD, CAD, and CSA certified.",
+    "location": "Hyderabad, India",
+    "resumeUrl": "assets/lakshmi-chaitanya-reddy-idamakanti-servicenow-de.pdf",
+    "shortName": "Chaitanya",
     "resumeMode": "file",
-    "resumeName": "Lakshmi_Chaitanya_Reddy_Idamakanti.pdf",
+    "resumeName": "Lakshmi_Chaitanya_Reddy_Idamakanti-ServiceNow_Developer.pdf",
     "yearsRounding": "",
     "experienceYears": ""
   },
   "projects": [
     {
-      "id": "proj-1",
+      "id": "proj-2",
       "tech": [],
-      "blurb": "",
+      "blurb": "Fanatics · Freshservice API, ServiceNow API, JavaScript, Custom Objects",
       "image": {
         "alt": "",
         "src": ""
       },
       "links": [],
-      "title": "CSM – Customer Incident Communication Framework",
-      "result": "Integrated CSM Cases with ITSM Incidents using REST APIs to enable real-time bidirectional status updates and proactive customer notifications, reducing tier-1 support inquiry load.",
+      "title": "ServiceNow-to-Freshservice Catalog Migration",
+      "result": "Built API tooling to map catalog data into Freshservice, export review drafts, and log exceptions. Created 462 access request items and gave the team a shared checklist to review, publish, and track every item.",
+      "problem": "",
+      "approach": "",
+      "featured": false
+    },
+    {
+      "id": "proj-5",
+      "title": "Warehouse & Fulfillment Access Automation Service",
+      "blurb": "Fanatics · Java, Spring Boot, PostgreSQL, Informix, AIX, Kubernetes, Freshservice",
+      "result": "Co-developed a service to replace 40 ServiceNow flows and subflows. Consolidated nine request types and designed data sync to replace 33 scheduled imports. Added duplicate-request handling, parameterized database writes, retries, and data-loss safeguards.",
+      "tech": [],
+      "problem": "",
+      "approach": "",
+      "links": []
+    },
+    {
+      "id": "proj-6",
+      "title": "Okta Identity Pipeline",
+      "blurb": "Fanatics · Python, PostgreSQL, AWS S3 and SQS, Docker, Kubernetes, Okta API",
+      "result": "Built a pipeline that captures full Okta user snapshots every 30 minutes, validates and transforms the data, and records changes for audit. Incomplete extracts are rejected before downstream processing.",
+      "tech": [],
+      "problem": "",
+      "approach": "",
+      "links": []
+    },
+    {
+      "id": "proj-3",
+      "tech": [],
+      "blurb": "FIS",
+      "image": {
+        "alt": "",
+        "src": ""
+      },
+      "links": [],
+      "title": "Jira-to-ServiceNow Data Migration",
+      "result": "Migrated 200K+ records with zero data loss using custom REST scripts and Glide APIs. Validated the migration and optimized post-migration performance.",
+      "problem": "",
+      "approach": "",
+      "featured": false
+    },
+    {
+      "id": "proj-1",
+      "tech": [],
+      "blurb": "FIS",
+      "image": {
+        "alt": "",
+        "src": ""
+      },
+      "links": [],
+      "title": "Customer Incident Communication & eBonding Framework",
+      "result": "Integrated CSM cases with ITSM incidents for real-time bidirectional updates and proactive notifications, reducing tier-1 support volume. Designed reusable REST/SOAP eBonding to synchronize enterprise systems with the ServiceNow CMDB.",
       "problem": "",
       "approach": "",
       "featured": true
     },
     {
-      "id": "proj-2",
-      "tech": [],
-      "blurb": "Designed a reusable eBonding integration architecture utilizing REST/SOAP APIs to synchronize external customer data directly into ServiceNow CMDB records.",
-      "image": {
-        "alt": "",
-        "src": ""
-      },
-      "links": [],
-      "title": "eBonding & CMDB Integration Framework",
-      "result": "",
-      "problem": "",
-      "approach": "",
-      "featured": false
-    },
-    {
-      "id": "proj-3",
-      "tech": [],
-      "blurb": "",
-      "image": {
-        "alt": "",
-        "src": ""
-      },
-      "links": [],
-      "title": "JIRA to ServiceNow Data Migration",
-      "result": "Migrated 200K+ records using custom REST scripts and Glide APIs while ensuring zero data loss and post-migration script performance optimization.",
-      "problem": "",
-      "approach": "",
-      "featured": false
-    },
-    {
       "id": "proj-4",
       "tech": [],
-      "blurb": "Configured Catalog Builder interfaces and custom flows, empowering non-technical business users to deploy catalog items independently and reducing development lead time.",
+      "blurb": "FIS",
       "image": {
         "alt": "",
         "src": ""
       },
       "links": [],
-      "title": "Catalog Builder & OOTB Automation",
-      "result": "",
+      "title": "Catalog Builder & Self-Service Automation",
+      "result": "Configured Catalog Builder and automated fulfillment flows so non-technical teams could deploy catalog items independently, cutting development lead time.",
       "problem": "",
       "approach": "",
       "featured": false
@@ -180,7 +238,7 @@
   "experience": [
     {
       "id": "exp-1",
-      "role": "Senior ServiceNow Developer",
+      "role": "Software Engineer III – Senior ServiceNow Developer",
       "tech": [
         "Flow Designer",
         "ServiceNow SDK",
@@ -190,16 +248,35 @@
       "company": "Fanatics",
       "endDate": null,
       "summary": "",
-      "location": "",
+      "location": "Hyderabad, India",
       "startDate": "2026-05",
       "highlights": [
-        "AI-Driven Workflow & Integration Optimization: Leveraged enterprise AI tools (Claude, ServiceNow SDK) to audit custom applications, automate repetitive design processes, and map end-to-end architecture diagrams via Lucid MCP for platform migration strategies.",
-        "Slack Spoke & Multi-Channel Approvals: Engineered dynamic approval payloads using Flow Designer and REST integrations to automate requests and cross-platform notifications."
+        "Helped lead the ServiceNow-to-Freshservice catalog migration and built API tooling that moved 462 access request items with forms, grants, approvals, and fulfillment tasks.",
+        "Analyzed 10 custom ServiceNow applications using the ServiceNow SDK and Claude. Produced 41 architecture, data model, and process diagrams.",
+        "Delivered the Okta integration for a replacement identity platform, including scheduled extraction, transformation, and audit logging with Python, PostgreSQL, and AWS.",
+        "Co-developed a Java access automation service for warehouse and fulfillment systems. Configured nine request types for account creation, access changes, and offboarding across Informix and AIX.",
+        "Condensed Slack approvals into a single summary, extended approvals to external portal users, and linked messages directly to approval records.",
+        "Extended warehouse access provisioning to new onboarding and existing role-based requests, with matching results across tested paths.",
+        "Created an alert for possible identity feed failures when no users are added in 24 hours, and built HR survey reports for completion status and task ownership.",
+        "Set up four Active Directory orchestration servers, connected Freshservice to Okta, and completed 90+ Jira items in seven months alongside code reviews and production support."
       ]
     },
     {
+      "id": "exp-3",
+      "company": "EY",
+      "role": "Senior – Senior ServiceNow Developer",
+      "startDate": "2026-02",
+      "endDate": "2026-05",
+      "location": "Hyderabad, India",
+      "highlights": [
+        "Developed and configured scoped ServiceNow applications to automate complex enterprise tax workflows, with role-based security controls and scalable data models."
+      ],
+      "summary": "",
+      "tech": []
+    },
+    {
       "id": "exp-2",
-      "role": "Software Engineer II",
+      "role": "Software Engineer II – ServiceNow Developer",
       "tech": [
         "Service Portal",
         "CMDB",
@@ -210,19 +287,18 @@
         "Flow Designer"
       ],
       "company": "FIS",
-      "endDate": "2026-03",
+      "endDate": "2026-02",
       "summary": "",
-      "location": "",
+      "location": "Bengaluru, India",
       "startDate": "2022-06",
       "highlights": [
-        "CSM & ITSM Implementation: Architected and customized ServiceNow CSM cases and ITSM modules (Incident",
-        "Problem, Change, Catalog), optimizing solution architecture and adherence to ITIL best practices.",
-        "Server & Client Scripting: Authored custom logic using Script Includes, Business Rules, UI Policies, and Glide APIs for complex CRUD operations and workflow execution.",
-        "Flow Designer & Process Automation: Configured OOTB workflows and created custom Flow Designer solutions to automate case routing, request fulfillment, and incident auto-prioritization.",
-        "CMDB & API Integrations: Developed eBonding integrations using REST/SOAP APIs to connect CMDB data models and third-party enterprise platforms seamlessly.",
-        "Service Portal & UI Builder: Built and enhanced custom Service Portal widgets and UI Builder components, improving external user engagement and internal support interface usability.",
-        "Testing & Quality Assurance: Authored UAT scripts, led functional validation testing, and conducted root-cause troubleshooting to maintain continuous platform stability and performance.",
-        "Agile & Governance: Participated in Agile ceremonies, stakeholder design reviews, and enforced secure platform controls through ACLs and secure API protocols."
+        "Architected, configured, and supported CSM cases and ITSM modules covering Incident, Problem, Change, and Service Catalog, aligned with ITIL and enterprise governance.",
+        "Enforced data privacy with ACLs, scoped roles, and secure REST/SOAP authentication.",
+        "Built Flow Designer workflows for case routing, request fulfillment, approvals, and incident prioritization.",
+        "Authored Script Includes, Business Rules, UI Policies, Client Scripts, and Glide API logic for data operations and workflow orchestration.",
+        "Developed reusable REST/SOAP eBonding integrations connecting enterprise systems and CMDB data models.",
+        "Built Service Portal widgets and UI Builder components to improve self-service, knowledge discovery, and agent usability.",
+        "Managed defect resolution, root-cause troubleshooting, UAT scripting, and release readiness in Jira across Agile sprints."
       ]
     }
   ],
@@ -245,23 +321,23 @@
   "certifications": [
     {
       "abbr": "",
-      "name": "Certified System Administrator (CSA) ServiceNow",
+      "name": "Certified Implementation Specialist – Human Resources (CIS-HRSD)",
       "year": "",
-      "issuer": "",
+      "issuer": "ServiceNow",
       "credentialUrl": ""
     },
     {
       "abbr": "",
-      "name": "Certified Application Developer (CAD) ServiceNow",
+      "name": "Certified Application Developer (CAD)",
       "year": "",
-      "issuer": "",
+      "issuer": "ServiceNow",
       "credentialUrl": ""
     },
     {
       "abbr": "",
-      "name": "Certified Implementation Specialist – HRSD (CIS-HRSD) ServiceNow",
+      "name": "Certified System Administrator (CSA)",
       "year": "",
-      "issuer": "",
+      "issuer": "ServiceNow",
       "credentialUrl": ""
     }
   ],
